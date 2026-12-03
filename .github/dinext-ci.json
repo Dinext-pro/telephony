@@ -1,0 +1,7 @@
+{
+  "app": "telephony",
+  "package_dir": "telephony",
+  "mode": "repository",
+  "gitflow": false,
+  "frontend_tests": false
+}

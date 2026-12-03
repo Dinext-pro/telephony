@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "upstream": "frappe/telephony",
+  "selected_tag": null,
+  "selected_commit": "99c0c3b2cbd70246ed33295ebe8548e2ddded17d",
+  "integration_branch": "dinext/main/develop",
+  "automatic_sync": false
+}
